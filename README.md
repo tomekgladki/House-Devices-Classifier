@@ -17,7 +17,7 @@ Dane pochodzą ze zbioru **REDD** (http://redd.csail.mit.edu/) i zawierają:
 - Okres pomiarowy: 16.04.2011 - 21.04.2011
 - ~15 000 pomiarów
 
-## 🧠 Metody
+## Metody
 Wykorzystaliśmy **Ukryte Modele Markowa (HMM)** do klasyfikacji:
 - Modelowanie sekwencji poboru mocy jako procesów stochastycznych
 - Automatyczne wykrywanie ukrytych stanów urządzeń
